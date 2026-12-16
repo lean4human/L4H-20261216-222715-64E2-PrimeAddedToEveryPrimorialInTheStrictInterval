@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-222715-64E2-PrimeAddedToEveryPrimorialInTheStrictInterval",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a7eea02490dcb8e65f6a6fa0002ee8c9cc4ccc5bebe3ff45d5e2ccd714767e00",
+      "source": {
+        "revision": "845c10dc16b253d6ed401c46e817f65f06d0766d",
+        "path": "README.md",
+        "sha256": "2432353bb333e61ab1af91ed436192ce53f9a73fcfcb5d64f39c10f676ecd19f",
+        "authors": [
+          "Marian Deaconescu"
+        ],
+        "locator": "Erdős Problems no. 779, main question in the problem box. The historical pointer is Richard K. Guy, A Miscellany of Erdős Problems, p. 120.",
+        "prior_credit": "T. F. Bloom’s index attributes the question to Marian Deaconescu and points to Richard K. Guy’s 1983 article. The fixed transcription supplies the wording used for this target."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number $n>1$, let $p_1<\\cdots<p_n$ be the first $n$ primes and set $P=\\prod_{i=1}^{n}p_i$. Does there always exist a prime $p$ with $p_n<p<P$ such that $P+p$ is prime?",
+          "title": "Can adding a prime between the largest factor and the primorial give a prime? (Erdős Problem 779)",
+          "value": "This formalization fixes the strict interval for the prime added to the product of the first primes and requires the resulting sum to be prime. It gives a precise statement for verifying either a general proof or a counterexample at a single admissible index."
+        },
+        "zh": {
+          "statement": "对任意自然数 $n>1$，设 $p_1<\\cdots<p_n$ 是最小的 $n$ 个素数，并令 $P=\\prod_{i=1}^{n}p_i$。是否总存在一个素数 $p$，满足 $p_n<p<P$，使得 $P+p$ 也是素数？",
+          "title": "在最大素因子和素数阶乘之间选一个素数，加到素数阶乘上能否得到素数？（Erdős 第 779 题）",
+          "value": "形式化明确了前若干个素数之积所加素数的严格区间，并要求所得的和也是素数。一般性证明或某个合格下标处的反例，都可据此验证。"
+        }
+      }
+    }
+  }
 }
